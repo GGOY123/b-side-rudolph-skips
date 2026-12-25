@@ -32,6 +32,9 @@ function assertValidEntry(text: string): void {
   if (!text.trim()) {
     throw new Error("entry must not be only whitespace");
   }
+  if (!text.startsWith("B-Side,")) {
+    throw new Error("entry must open with the backup reindeer's name, B-Side");
+  }
   if (!/backup reindeer/i.test(text) || !/Santa/i.test(text)) {
     throw new Error("entry must name Santa's backup reindeer");
   }

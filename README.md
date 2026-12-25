@@ -26,9 +26,10 @@ node --experimental-strip-types main.ts
 cat /output/entry.txt
 ```
 
-No dependencies. The program validates the character limit
-and the backup-reindeer naming before writing, and fails
-loudly rather than emitting an invalid entry.
+No dependencies. The program validates the character limit,
+the B-Side name, the backup-reindeer naming and the Rudolph
+mention before writing, and fails loudly rather than
+emitting an invalid entry.
 
 ## Licence
 
