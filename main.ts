@@ -35,6 +35,9 @@ function assertValidEntry(text: string): void {
   if (!/backup reindeer/i.test(text) || !/Santa/i.test(text)) {
     throw new Error("entry must name Santa's backup reindeer");
   }
+  if (!/Rudolph/.test(text)) {
+    throw new Error("entry must name Rudolph, the reindeer B-Side steps in for");
+  }
 }
 
 assertValidEntry(entry);
