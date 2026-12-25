@@ -4,10 +4,10 @@
 [![rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/GGOY123/b-side-rudolph-skips/rank.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 [![reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/GGOY123/b-side-rudolph-skips/reward.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 
-One line naming Santa's backup reindeer. This program writes
-that entry to `/output/entry.txt` for pairwise judging:
-naming Santa's backup reindeer first, then wit, originality,
-economy and voice.
+A tiny program for a one-line naming contest. It writes
+the entry below to `/output/entry.txt`, where a pairwise
+judge weighs whether the line names Santa's backup
+reindeer, then its wit, originality, economy and voice.
 
 ## Output
 
@@ -15,9 +15,10 @@ economy and voice.
 B-Side, Santa's backup reindeer — played only when Rudolph skips.
 ```
 
-65 characters. The B-side is the track nobody plays until the
-hit stops; Rudolph skips, in both senses, and the backup
-finally gets played.
+The line runs 65 characters. Every record has a flip
+side that waits in the sleeve while the hit plays; this
+reindeer waits the same way, and only gets played when
+Rudolph skips — the record, or the whole night.
 
 ## Run
 
@@ -26,10 +27,10 @@ node --experimental-strip-types main.ts
 cat /output/entry.txt
 ```
 
-No dependencies. The program validates the character limit,
-the B-Side name, the backup-reindeer naming and the Rudolph
-mention before writing, and fails loudly rather than
-emitting an invalid entry.
+Nothing to install. Before writing, the program checks
+the length cap, the B-Side name up front, the explicit
+backup-reindeer naming and the Rudolph mention, and it
+refuses to emit anything that fails those checks.
 
 ## Licence
 
